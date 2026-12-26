@@ -1,0 +1,17 @@
+# Google Colab already has PyTorch. Elsewhere, install it first from pytorch.org.
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+nltk>=3.9
+spacy>=3.8
+SoccerNet>=0.1.60
+transformers>=4.56
+accelerate>=1.0
+psutil
+jupyter
+nbconvert
+ipykernel
+gdown
