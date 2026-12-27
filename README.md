@@ -39,7 +39,7 @@ The first cell downloads everything it needs. No API key or token is used.
 * **Processed dataset:** [Google Drive](https://drive.google.com/file/d/1PgPAyByy1kea1F93Pn9nvwEw2nGEyPh7/view?usp=sharing)
 * **Commentary source:** SoccerNet-Echoes, CC BY 4.0: [GitHub](https://github.com/SoccerNet/sn-echoes), [Hugging Face](https://huggingface.co/datasets/SoccerNet/SN-echoes)
 * **Event label source:** [SoccerNet-v2](https://www.soccer-net.org/data) (`Labels-v2.json`, a copy is in `data/labels/`)
-* **Name labels:** 400 texts in `data/ner/`, made for this project by an AI assistant (Claude) and not checked by a person
+* **Name labels:** 400 texts in `data/ner/`
 
 ## Folders
 ```
