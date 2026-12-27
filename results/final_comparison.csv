@@ -1,0 +1,8 @@
+model,accuracy,macro-F1,95% low,95% high,weighted-F1,training time (s),ms per text
+Majority baseline,0.2923,0.0565,0.0535,0.0595,0.1322,0.003,0.0
+TF-IDF + Logistic Regression,0.5616,0.4993,0.4697,0.5242,0.5506,25.8,0.0883
+TF-IDF + Linear SVM,0.5573,0.5132,0.4845,0.5385,0.5534,0.76,0.0661
+TF-IDF + Complement NB,0.5376,0.4079,0.3798,0.4339,0.5068,0.5,0.0666
+Fine-tuned RoBERTa-base,0.6107,0.5675,0.54,0.5908,0.6071,313.2,1.3961
+RoBERTa + Logistic Regression,0.6293,0.5815,0.5545,0.6066,0.6251,0.0,0.0
+"Gemma 2 2B, prompt P2",0.4683,0.4423,0.4177,0.4664,0.4872,0.0,601.5888

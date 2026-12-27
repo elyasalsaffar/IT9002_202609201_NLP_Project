@@ -1,0 +1,6 @@
+,accuracy,macro-F1,weighted-F1,train time (s)
+Majority baseline,0.2923,0.0565,0.1322,0.003
+TF-IDF + Logistic Regression,0.5616,0.4993,0.5506,25.8
+TF-IDF + Linear SVM,0.5573,0.5132,0.5534,0.76
+TF-IDF + Complement NB,0.5376,0.4079,0.5068,0.5
+Fine-tuned RoBERTa-base,0.6107,0.5675,0.6071,313.2

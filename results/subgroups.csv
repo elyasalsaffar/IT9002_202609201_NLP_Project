@@ -1,0 +1,9 @@
+group,value,matches,examples,accuracy,macro-F1,95% low,95% high
+league,england_epl,13,948,0.597,0.547,0.514,0.586
+league,europe_uefa-champions-league,7,533,0.617,0.575,0.526,0.619
+league,germany_bundesliga,1,66,0.712,0.71,0.534,0.81
+league,italy_serie-a,1,79,0.608,0.547,0.38,0.653
+league,spain_laliga,3,249,0.622,0.592,0.515,0.66
+speed,fast,10,645,0.598,0.552,0.502,0.595
+speed,medium,14,714,0.622,0.598,0.558,0.635
+speed,slow,10,516,0.61,0.537,0.482,0.584

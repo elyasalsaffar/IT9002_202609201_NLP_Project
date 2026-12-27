@@ -1,0 +1,4 @@
+set,texts,matches,words,PLAYER,TEAM,PERSON
+train,240,80,12397,733,199,54
+val,60,27,2920,166,41,6
+test,100,25,5349,299,97,16

@@ -1,0 +1,10 @@
+window type,size,val macro-F1
+fixed,±10 s,0.5199
+adaptive,±8 s at median speed,0.5098
+adaptive,±10 s at median speed,0.5115
+adaptive,±12 s at median speed,0.5123
+words,±10 words each side,0.4635
+words,±15 words each side,0.4943
+words,±20 words each side,0.5046
+words,±25 words each side,0.4923
+words,±30 words each side,0.4886

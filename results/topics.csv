@@ -1,0 +1,11 @@
+topic,top words,texts,strongest class,times above average
+2,"card, yellow, challenge, foul, referee, yeah, shown, caught, late, gets",666,Card,8.0
+4,"corner, another, take, post, towards, header, near, behind, save, comes",956,Corner,3.7
+9,"heres, offside, flag, towards, chance, forward, caught, real, save, remarkable",653,Offside,3.4
+7,"goal, scored, lead, goes, towards, chance, scoring, run, wonderful, end",772,Goal,3.2
+6,"last, game, season, two, minutes, three, goals, come, scored, player",1952,Substitution,2.6
+1,"kick, free, given, challenge, referee, goes, kicks, gone, give, gives",836,Free-kick,2.5
+3,"half, first, second, start, match, minutes, hour, chance, leg, touch",762,Substitution,1.5
+0,"ball, great, run, trying, forward, play, touch, look, yeah, pass",985,Offside,1.4
+8,"right, side, left, hand, foot, comes, far, play, shot, post",926,Shot,1.4
+5,"away, shot, given, gets, foul, header, straight, give, getting, gives",880,Free-kick,1.3

@@ -1,0 +1,4 @@
+version,segments,words,halves < 100 segments,consecutive duplicates,duplicate rate %
+whisper_v1,197977,1410710,54,18165,9.18
+whisper_v2,193198,1393158,55,18053,9.34
+whisper_v3,224965,1449538,57,21972,9.77

@@ -1,0 +1,9 @@
+label,pred,errors,share of true class %
+Shot,Goal,74,13.4
+Shot,Corner,69,12.5
+Shot,Foul,57,10.3
+Foul,Card,53,9.7
+Foul,Shot,52,9.5
+Free-kick,Shot,37,38.9
+Corner,Shot,36,14.6
+Corner,Foul,33,13.4

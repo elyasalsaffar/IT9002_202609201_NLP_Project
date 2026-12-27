@@ -1,0 +1,4 @@
+prompt,val macro-F1,val accuracy,unreadable %,seconds,ms per text,input tokens per text,GPU watts
+P1 Simple,0.4327,0.4525,7.5,117.1883,292.9708,116.8275,64.534
+P2 Definitions,0.4603,0.4875,6.75,239.1775,597.9437,274.8275,69.944
+P3 Examples,0.4358,0.475,7.0,525.5934,1313.9836,628.8275,64.772

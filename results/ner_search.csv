@@ -1,0 +1,4 @@
+learning rate,best val F1,best epoch,train time (s)
+0.0,0.9061,4,40.4
+0.0,0.9147,10,58.5
+0.0,0.9129,3,39.5

@@ -1,0 +1,68 @@
+{
+  "Majority baseline": {
+    "accuracy": 0.2922666666666667,
+    "macro-F1": 0.05654147750722245,
+    "weighted-F1": 0.1322015132755537,
+    "train time (s)": 0.003
+  },
+  "TF-IDF + Logistic Regression": {
+    "accuracy": 0.5616,
+    "macro-F1": 0.49929929010520874,
+    "weighted-F1": 0.5505506253362633,
+    "train time (s)": 25.8,
+    "inference ms / 1k docs": 88.3,
+    "config": {
+      "C": 10.0,
+      "class_weight": "balanced",
+      "ngram_range": "(1, 2)",
+      "min_df": 1
+    }
+  },
+  "TF-IDF + Linear SVM": {
+    "accuracy": 0.5573333333333333,
+    "macro-F1": 0.5132050523569047,
+    "weighted-F1": 0.5534250046650173,
+    "train time (s)": 0.76,
+    "inference ms / 1k docs": 66.1,
+    "config": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "ngram_range": "(1, 2)",
+      "min_df": 1
+    }
+  },
+  "TF-IDF + Complement NB": {
+    "accuracy": 0.5376,
+    "macro-F1": 0.4078596440244823,
+    "weighted-F1": 0.506837319369452,
+    "train time (s)": 0.5,
+    "inference ms / 1k docs": 66.6,
+    "config": {
+      "alpha": 0.3,
+      "norm": false,
+      "ngram_range": "(1, 2)",
+      "min_df": 3
+    }
+  },
+  "Fine-tuned RoBERTa-base": {
+    "accuracy": 0.6106666666666667,
+    "macro-F1": 0.56753282065751,
+    "weighted-F1": 0.6070592635395116,
+    "train time (s)": 313.2,
+    "inference ms / 1k docs": 1396.1,
+    "config": {
+      "lr": 1e-05,
+      "weighted": true,
+      "best epoch": 6
+    }
+  },
+  "RoBERTa + Logistic Regression": {
+    "accuracy": 0.6293333333333333,
+    "macro-F1": 0.581502493475485,
+    "weighted-F1": 0.625052615144389,
+    "train time (s)": 0,
+    "config": {
+      "weight on RoBERTa": 0.6
+    }
+  }
+}

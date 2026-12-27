@@ -1,0 +1,5 @@
+model,trained on,training examples,test on English,test on translated
+Logistic Regression,original English only,5602,0.4993,0.3899
+Logistic Regression,translated only,14385,0.4249,0.4825
+Logistic Regression,both,19987,0.4936,0.4893
+RoBERTa,original English only,5602,0.5675,0.4558

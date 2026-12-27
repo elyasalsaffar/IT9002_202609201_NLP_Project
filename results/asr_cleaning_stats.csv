@@ -1,0 +1,10 @@
+,segments
+segments_in,193198
+dropped_repeated_hallucination,11349
+dropped_consecutive_duplicate,17855
+segments_out,163441
+collapsed_loops,95
+dropped_non_latin,9
+dropped_no_commentary,259
+dropped_empty,82
+dropped_half_after_cleaning,203

@@ -1,0 +1,78 @@
+half,minute,event (predicted),event (true),players,teams
+1,2,Foul,Shot,"Fabio Contral, Alvaro Abelard, Sami Kadir, Isco, Herger",Madrid
+1,6,Corner,Corner,Villanueva,Isco
+1,9,Corner,Corner,"Sami Kadira, Barnetta, Csupo Moting, Pepe",Isco
+1,10,Shot,Shot,"Höger, Csupo Moting, Max Meyer, Untular, Eric Csupo Moting, Schalke",
+1,12,Shot,Offside,"Gareth Bale, Barnett, Choupo - Moting, Herger, Schalke",Real Madrid
+1,18,Foul,Shot,Max Meyer,"Madrid, Germany"
+1,20,Goal,Shot,"Schalke, Max Meyer, Tranquillo, Barnetta, Untala, Fruits",
+1,20,Goal,Goal,"Schalke, Max Meyer, Tranquillo, Barnetta, Untala, Fruits",
+1,20,Goal,Goal,"Schalke, Max Meyer, Tranquillo, Barnetta, Untala, Fruits",
+1,25,Goal,Corner,"Choupo - Moting, Nuno, Cristiano Ronaldo",
+1,25,Goal,Shot,"Nuno, Cristiano Ronaldo",
+1,25,Goal,Goal,"Nuno, Cristiano Ronaldo",
+1,27,Offside,Offside,"Ronaldo, Bale",
+1,28,Shot,Shot,"Rolando, Gareth Bale",
+1,29,Substitution,Substitution,"Klaas - Jan Outelaar, Eric Choupo - Moting, Leroy Sané, Fuchs, Outelaar",Schalke
+1,30,Foul,Foul,"Fuchs, Outelaar",
+1,31,Card,Foul,"Ronaldo, Hurger",Real Madrid
+1,31,Card,Card,"Ronaldo, Hurger",Real Madrid
+1,32,Shot,Corner,"Fuchs, Matip, Casillas",
+1,32,Shot,Shot,"Matip, Casillas",
+1,35,Shot,Shot,"Stasic, Kroos, Hopson",
+1,39,Shot,Shot,"Manetta, Sane, Huntelaar, Casillas",
+1,40,Goal,Shot,"Huntelaar, Sane, Fuchs",
+1,40,Goal,Shot,"Huntelaar, Maier, Schalke, Jan Huntelaar",
+1,40,Goal,Goal,"Huntelaar, Maier, Schalke, Jan Huntelaar",
+1,40,Goal,Shot,"Huntelaar, Maier, Schalke, Jan Huntelaar",
+1,40,Goal,Goal,"Huntelaar, Maier, Schalke, Jan Huntelaar",
+1,43,Corner,Corner,"Barnetta, Salah, Isco",
+1,44,Shot,Shot,"Gareth Bale, Sami Khedira, Bella, Reuter, Herbert, Barnetta",
+1,45,Goal,Shot,"Isco, Fabio Contral, Ronaldo, Cristiano Ronaldo",Real Madrid
+1,45,Goal,Goal,"Isco, Fabio Contral, Ronaldo, Cristiano Ronaldo",Real Madrid
+2,1,Shot,Shot,"Ronaldo, Modric, Fuchs, Barnetta, Casillas",
+2,2,Foul,Foul,"Barnetta, Casillas, Hervedes, Ronaldo",
+2,3,Foul,Corner,"Boutella, Casillas, Benzema, Bale, Hervedes",
+2,4,Foul,Shot,"Isco, Ronaldo",
+2,4,Corner,Corner,"Tiemann, Velo Royta",
+2,4,Corner,Foul,"Tiemann, Velo Royta",
+2,5,Shot,Corner,"Schalke, Fuchs, Barnett, Ronaldo, Isco, Benzema",
+2,7,Foul,Foul,"Chessick, Shawn Bale",Leicester
+2,7,Goal,Shot,"Fabio Quintra, Benzema, Karim Benzema",Real Madrid
+2,7,Goal,Goal,"Fabio Quintra, Benzema, Karim Benzema",Real Madrid
+2,7,Goal,Goal,"Fabio Quintra, Benzema, Karim Benzema",Real Madrid
+2,9,Card,Foul,,
+2,10,Foul,Foul,Coentrao,Real Madrid
+2,10,Foul,Card,,
+2,10,Foul,Card,,
+2,11,Corner,Corner,"Fuchs, Casillas, Matic",
+2,12,Goal,Shot,"Neustadter, Fuchs, Sané, Leroy Sané",
+2,12,Goal,Goal,"Neustadter, Fuchs, Sané, Leroy Sané",
+2,12,Substitution,Substitution,"Herger, Leon Garetska",
+2,13,Substitution,Substitution,"Leon Garetska, Garetska, Sami Khedira, Luka Modric",
+2,13,Substitution,Substitution,"Sami Khedira, Luka Modric, Fabio Coitral, Marcelo, Modric",
+2,17,Corner,Corner,"Barnett, Hervedes, Misheader, Casillas",
+2,17,Corner,Shot,"Barnett, Hervedes, Misheader, Casillas, Schalke",
+2,19,Shot,Shot,"Benzema, Isco",Schalke
+2,19,Substitution,Shot,"Garetzka, Maier, Max Maier, Sané, Roberto Di Matteo",
+2,20,Shot,Shot,"Casemiro, Abelard, Reuter","Porto, Basel, Real Madrid, Bucs"
+2,25,Shot,Shot,"Kroos, Cristiano Ronaldo, Tony Kroos, Velen Roy, Isco",Bayern
+2,25,Corner,Corner,"Modric, Kroos, Bale",
+2,25,Corner,Shot,"Modric, Kroos, Bale",
+2,26,Corner,Shot,"Pablo, Maia",
+2,28,Foul,Shot,"Mellon Reuter, Gareth Bale",
+2,32,Shot,Shot,"Neustadter, Meyer, Sané, Borutski",
+2,33,Offside,Offside,"Modric, Magic, Bentema",Real Madrid
+2,34,Foul,Shot,"Pepe, Fuchs, Macias",
+2,36,Substitution,Substitution,"Ronaldo, Schalke, Varanese, Atsuto Uchida",
+2,37,Foul,Foul,"Strike, Affairs, Modric",
+2,38,Shot,Shot,"Bale, Bentema, Isco",
+2,39,Goal,Shot,"Modric, Untular, Schalke",
+2,39,Goal,Goal,"Modric, Untular, Schalke",
+2,40,Foul,Shot,"Casillas, Schalke",Real Madrid
+2,42,Shot,Shot,"Maier, Sané, Modric, Kassias",
+2,42,Shot,Foul,"Kassias, Maier",
+2,45,Shot,Shot,"Sturzic, Untilard, Herve Dez, Casillas",Real Madrid
+2,48,Shot,Corner,"Schalke, Fuchs, Casillas, Christian Fuchs",Real Madrid
+2,48,Foul,Foul,"Schalke, Pepe, Herve des, Neustadt",
+2,48,Foul,Card,"Neustadt, Herve des",

@@ -1,0 +1,13 @@
+{
+  "checkpoint": "roberta-base",
+  "parameters (M)": 124.7,
+  "device": "Tesla T4",
+  "search runs": 8,
+  "search GPU time (min)": 39.9,
+  "final run time (min)": 5.2,
+  "epochs (final)": 6,
+  "peak GPU memory (GB)": 3.09,
+  "max_length": 128,
+  "batch size": 16,
+  "mixed precision": true
+}

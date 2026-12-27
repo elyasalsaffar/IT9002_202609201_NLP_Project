@@ -1,0 +1,6 @@
+preprocessing,vocabulary (uni+bigrams),mean tokens,val macro-F1
+raw cleaned text (no normalisation),37880,42.4,0.4906
+lowercase + punctuation,36565,42.4,0.5136
++ number/scoreline normalisation (chosen),36472,42.4,0.5199
++ stop-word removal,26900,23.3,0.5057
++ Porter stemming,34135,42.4,0.519

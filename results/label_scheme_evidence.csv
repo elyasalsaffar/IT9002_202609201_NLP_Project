@@ -1,0 +1,18 @@
+,"events (English, with commentary)",mentioned within -10..+15 s (%),project class
+Ball out of play,9213,2.6,excluded
+Throw-in,5574,6.9,excluded
+Foul,3122,30.6,Foul
+Indirect free-kick,2884,10.1,excluded
+Clearance,2194,2.6,excluded
+Shots on target,1536,16.9,Shot
+Shots off target,1471,13.9,Shot
+Corner,1330,41.0,Corner
+Substitution,812,41.5,Substitution
+Kick-off,702,0.9,excluded
+Yellow card,560,59.6,Card
+Offside,521,50.1,Offside
+Direct free-kick,509,23.0,Free-kick
+Goal,473,48.6,Goal
+Penalty,48,45.8,excluded
+Red card,13,,Card
+Yellow->red card,11,,Card
