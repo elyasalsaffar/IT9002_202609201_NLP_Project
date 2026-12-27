@@ -48,5 +48,3 @@ src/         loading and cleaning, text preparation, scores, settings, Colab set
 data/ner/    the labelled texts for Task 2
 results/     every score and prediction (csv, json)
 figures/     the figures used in the report
-```
-Model weights are not stored here because of their size. The notebooks train them again.
