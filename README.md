@@ -32,7 +32,7 @@ Scores are for 25 matches that the models never saw in training.
 2. Choose **Runtime → Change runtime type → T4 GPU**.
 3. Choose **Runtime → Run all**.
 
-The first cell downloads everything it needs. No API key or token is used.
+The first cell downloads everything it needs.
 
 ## Data
 * **Processed dataset:** [Google Drive](https://drive.google.com/file/d/1PgPAyByy1kea1F93Pn9nvwEw2nGEyPh7/view?usp=sharing)
