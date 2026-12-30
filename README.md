@@ -7,7 +7,6 @@
 | 1 | `notebooks/202609201_Task1.ipynb` | Classifies commentary into 8 match events: baseline, 3 classical models, fine-tuned RoBERTa, analysis, extra work | [Open in Colab](https://colab.research.google.com/github/elyasalsaffar/IT9002_202609201_NLP_Project/blob/main/notebooks/202609201_Task1.ipynb) |
 | 2 | `notebooks/202609201_Task2.ipynb` | Finds player, team and other names: ready-made taggers against a fine-tuned BERT | [Open in Colab](https://colab.research.google.com/github/elyasalsaffar/IT9002_202609201_NLP_Project/blob/main/notebooks/202609201_Task2.ipynb) |
 | 3 | `notebooks/202609201_LLM.ipynb` | Solves Task 1 by prompting Gemma 2 2B, and compares all models | [Open in Colab](https://colab.research.google.com/github/elyasalsaffar/IT9002_202609201_NLP_Project/blob/main/notebooks/202609201_LLM.ipynb) |
-| – | `notebooks/202609201_Demo.ipynb` | Live demo for the video: type a sentence and see the answers | [Open in Colab](https://colab.research.google.com/github/elyasalsaffar/IT9002_202609201_NLP_Project/blob/main/notebooks/202609201_Demo.ipynb) |
 
 ## Main results
 Scores are for 25 matches that the models never saw in training.
@@ -43,7 +42,7 @@ The first cell downloads everything it needs. No API key or token is used.
 
 ## Folders
 ```
-notebooks/   the three task notebooks, saved with their outputs, and the demo
+notebooks/   the three task notebooks, saved with their outputs
 src/         loading and cleaning, text preparation, scores, settings, Colab setup
 data/ner/    the labelled texts for Task 2
 results/     every score and prediction (csv, json)
